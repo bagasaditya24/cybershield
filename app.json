@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "cybershield",
+    "name": "CyberShield",
     "slug": "cybershield",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -10,15 +10,23 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.kelompok2kkp.cybershield",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundImage": "./assets/android-icon-monochrome.png"
       }
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "2b06855a-65c1-42ab-8fe8-0d37bc846aaf"
+      }
+    },
+    "plugins": [
+      "expo-audio"
+    ]
   }
 }
